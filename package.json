@@ -1,0 +1,9 @@
+{
+  "name": "bank_account_manager",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "bank_manager.js",
+  "dependencies": {
+    "analiza-sync": "^1.0.1"
+  }
+}
